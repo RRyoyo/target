@@ -1,0 +1,157 @@
+digraph "" {
+c194_OwnableUpgradeable -> c448_Initializable [ label="1" ];
+c194_OwnableUpgradeable -> c494_ContextUpgradeable [ label="2" ];
+c194_OwnableUpgradeable[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>OwnableUpgradeable</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    _getOwnableStorage()</TD></TR><TR><TD align="left">    __Ownable_init(address)</TD></TR><TR><TD align="left">    __Ownable_init_unchained(address)</TD></TR><TR><TD align="left">    _checkOwner()</TD></TR><TR><TD align="left">    _transferOwnership(address)</TD></TR><TR><TD align="left"><I>Modifiers:</I></TD></TR><TR><TD align="left">    onlyOwner()</TD></TR><TR><TD align="left"><I>Private Variables:</I></TD></TR><TR><TD align="left">    OwnableStorageLocation</TD></TR></TABLE> >];
+
+c448_Initializable[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>Initializable</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    _checkInitializing()</TD></TR><TR><TD align="left">    _disableInitializers()</TD></TR><TR><TD align="left">    _getInitializedVersion()</TD></TR><TR><TD align="left">    _isInitializing()</TD></TR><TR><TD align="left">    _getInitializableStorage()</TD></TR><TR><TD align="left"><I>Modifiers:</I></TD></TR><TR><TD align="left">    initializer()</TD></TR><TR><TD align="left">    reinitializer(uint64)</TD></TR><TR><TD align="left">    onlyInitializing()</TD></TR><TR><TD align="left"><I>Private Variables:</I></TD></TR><TR><TD align="left">    INITIALIZABLE_STORAGE</TD></TR></TABLE> >];
+
+c494_ContextUpgradeable -> c448_Initializable;
+c494_ContextUpgradeable[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>ContextUpgradeable</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    __Context_init()</TD></TR><TR><TD align="left">    __Context_init_unchained()</TD></TR><TR><TD align="left">    _msgSender()</TD></TR><TR><TD align="left">    _msgData()</TD></TR><TR><TD align="left">    _contextSuffixLength()</TD></TR></TABLE> >];
+
+c727_LTV -> c905_AuctionRead [ label="1" ];
+c727_LTV -> c2256_AuctionWrite [ label="2" ];
+c727_LTV -> c1419_ERC20Read [ label="3" ];
+c727_LTV -> c2633_ERC20Write [ label="4" ];
+c727_LTV -> c1594_LowLevelRebalanceRead [ label="5" ];
+c727_LTV -> c2810_LowLevelRebalanceWrite [ label="6" ];
+c727_LTV -> c1153_BorrowVaultRead [ label="7" ];
+c727_LTV -> c2378_BorrowVaultWrite [ label="8" ];
+c727_LTV -> c1393_CollateralVaultRead [ label="9" ];
+c727_LTV -> c2500_CollateralVaultWrite [ label="10" ];
+c727_LTV -> c2196_AdministrationWrite [ label="11" ];
+c727_LTV -> c857_AdministrationRead [ label="12" ];
+c727_LTV -> c2668_InitializeWrite [ label="13" ];
+c727_LTV -> c194_OwnableUpgradeable [ label="14" ];
+c727_LTV[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>LTV</B></TD></TR></TABLE> >];
+
+c857_AdministrationRead -> c3650_GetLendingConnectorStateReader [ label="1" ];
+c857_AdministrationRead -> c4278_FacadeImplementationState [ label="2" ];
+c857_AdministrationRead[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>AdministrationRead</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    isDepositDisabled()</TD></TR><TR><TD align="left">    isWithdrawDisabled()</TD></TR><TR><TD align="left">    isWhitelistActivated()</TD></TR><TR><TD align="left">    isVaultDeleveraged()</TD></TR><TR><TD align="left">    isProtocolPaused()</TD></TR><TR><TD align="left">    isSoftLiquidationEnabledForAnyone()</TD></TR><TR><TD align="left">    getLendingConnector()</TD></TR></TABLE> >];
+
+c905_AuctionRead -> c3677_GetAuctionStateReader [ label="1" ];
+c905_AuctionRead -> c4278_FacadeImplementationState [ label="2" ];
+c905_AuctionRead[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>AuctionRead</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    previewExecuteAuctionBorrow(int256)</TD></TR><TR><TD align="left">    previewExecuteAuctionCollateral(int256)</TD></TR></TABLE> >];
+
+c1153_BorrowVaultRead -> c4170_PreviewDepositVaultStateReader [ label="1" ];
+c1153_BorrowVaultRead -> c4214_PreviewWithdrawVaultStateReader [ label="2" ];
+c1153_BorrowVaultRead -> c4030_MaxDepositMintBorrowVaultStateReader [ label="3" ];
+c1153_BorrowVaultRead -> c4086_MaxWithdrawRedeemBorrowVaultStateReader [ label="4" ];
+c1153_BorrowVaultRead -> c4278_FacadeImplementationState [ label="5" ];
+c1153_BorrowVaultRead[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>BorrowVaultRead</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    previewDeposit(uint256)</TD></TR><TR><TD align="left">    previewWithdraw(uint256)</TD></TR><TR><TD align="left">    previewMint(uint256)</TD></TR><TR><TD align="left">    previewRedeem(uint256)</TD></TR><TR><TD align="left">    maxDeposit(address)</TD></TR><TR><TD align="left">    maxWithdraw(address)</TD></TR><TR><TD align="left">    maxMint(address)</TD></TR><TR><TD align="left">    maxRedeem(address)</TD></TR><TR><TD align="left">    convertToShares(uint256)</TD></TR><TR><TD align="left">    convertToAssets(uint256)</TD></TR><TR><TD align="left">    totalAssets()</TD></TR><TR><TD align="left">    totalAssets(bool)</TD></TR><TR><TD align="left">    asset()</TD></TR></TABLE> >];
+
+c1393_CollateralVaultRead -> c4056_MaxDepositMintCollateralVaultStateReader [ label="1" ];
+c1393_CollateralVaultRead -> c4116_MaxWithdrawRedeemCollateralVaultStateReader [ label="2" ];
+c1393_CollateralVaultRead -> c4278_FacadeImplementationState [ label="3" ];
+c1393_CollateralVaultRead[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>CollateralVaultRead</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    previewDepositCollateral(uint256)</TD></TR><TR><TD align="left">    previewWithdrawCollateral(uint256)</TD></TR><TR><TD align="left">    previewMintCollateral(uint256)</TD></TR><TR><TD align="left">    previewRedeemCollateral(uint256)</TD></TR><TR><TD align="left">    maxDepositCollateral(address)</TD></TR><TR><TD align="left">    maxWithdrawCollateral(address)</TD></TR><TR><TD align="left">    maxMintCollateral(address)</TD></TR><TR><TD align="left">    maxRedeemCollateral(address)</TD></TR><TR><TD align="left">    convertToSharesCollateral(uint256)</TD></TR><TR><TD align="left">    convertToAssetsCollateral(uint256)</TD></TR><TR><TD align="left">    totalAssetsCollateral()</TD></TR><TR><TD align="left">    totalAssetsCollateral(bool)</TD></TR><TR><TD align="left">    assetCollateral()</TD></TR></TABLE> >];
+
+c1419_ERC20Read -> c4403_LTVState [ label="1" ];
+c1419_ERC20Read -> c4278_FacadeImplementationState [ label="2" ];
+c1419_ERC20Read[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>ERC20Read</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    totalSupply()</TD></TR></TABLE> >];
+
+c1594_LowLevelRebalanceRead -> c4004_PreviewLowLevelRebalanceStateReader [ label="1" ];
+c1594_LowLevelRebalanceRead -> c3955_MaxLowLevelRebalanceSharesStateReader [ label="2" ];
+c1594_LowLevelRebalanceRead -> c3888_MaxLowLevelRebalanceBorrowStateReader [ label="3" ];
+c1594_LowLevelRebalanceRead -> c3920_MaxLowLevelRebalanceCollateralStateReader [ label="4" ];
+c1594_LowLevelRebalanceRead -> c4278_FacadeImplementationState [ label="5" ];
+c1594_LowLevelRebalanceRead[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>LowLevelRebalanceRead</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    previewLowLevelRebalanceShares(int256)</TD></TR><TR><TD align="left">    previewLowLevelRebalanceBorrow(int256)</TD></TR><TR><TD align="left">    previewLowLevelRebalanceCollateral(int256)</TD></TR><TR><TD align="left">    previewLowLevelRebalanceBorrowHint(int256,bool)</TD></TR><TR><TD align="left">    previewLowLevelRebalanceCollateralHint(int256,bool)</TD></TR><TR><TD align="left">    maxLowLevelRebalanceShares()</TD></TR><TR><TD align="left">    maxLowLevelRebalanceBorrow()</TD></TR><TR><TD align="left">    maxLowLevelRebalanceCollateral()</TD></TR></TABLE> >];
+
+c2196_AdministrationWrite -> c4403_LTVState [ label="1" ];
+c2196_AdministrationWrite -> c2539_CommonWrite [ label="2" ];
+c2196_AdministrationWrite -> c4278_FacadeImplementationState [ label="3" ];
+c2196_AdministrationWrite[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>AdministrationWrite</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    setTargetLtv(uint16,uint16)</TD></TR><TR><TD align="left">    setMaxSafeLtv(uint16,uint16)</TD></TR><TR><TD align="left">    setMinProfitLtv(uint16,uint16)</TD></TR><TR><TD align="left">    setFeeCollector(address)</TD></TR><TR><TD align="left">    setMaxTotalAssetsInUnderlying(uint256)</TD></TR><TR><TD align="left">    setMaxDeleverageFee(uint16,uint16)</TD></TR><TR><TD align="left">    setIsWhitelistActivated(bool)</TD></TR><TR><TD align="left">    setWhitelistRegistry(address)</TD></TR><TR><TD align="left">    setIsSoftLiquidationEnabledForAnyone(bool)</TD></TR><TR><TD align="left">    setSlippageConnector(address,bytes)</TD></TR><TR><TD align="left">    allowDisableFunctions(bytes4[],bool)</TD></TR><TR><TD align="left">    setIsDepositDisabled(bool)</TD></TR><TR><TD align="left">    setIsWithdrawDisabled(bool)</TD></TR><TR><TD align="left">    setIsProtocolPaused(bool)</TD></TR><TR><TD align="left">    setLendingConnector(address,bytes)</TD></TR><TR><TD align="left">    setOracleConnector(address,bytes)</TD></TR><TR><TD align="left">    deleverageAndWithdraw(uint256,uint16,uint16)</TD></TR><TR><TD align="left">    softLiquidation(uint256)</TD></TR><TR><TD align="left">    updateEmergencyDeleverager(address)</TD></TR><TR><TD align="left">    updateGuardian(address)</TD></TR><TR><TD align="left">    updateGovernor(address)</TD></TR><TR><TD align="left">    setMaxGrowthFee(uint16,uint16)</TD></TR><TR><TD align="left">    setVaultBalanceAsLendingConnector(address,bytes)</TD></TR><TR><TD align="left">    setSlippageConnectorData(bytes)</TD></TR><TR><TD align="left">    sweep(address,uint256)</TD></TR><TR><TD align="left">    setSoftLiquidationFee(uint16,uint16)</TD></TR><TR><TD align="left">    setSoftLiquidationLtv(uint16,uint16)</TD></TR></TABLE> >];
+
+c2256_AuctionWrite -> c4403_LTVState [ label="1" ];
+c2256_AuctionWrite -> c2539_CommonWrite [ label="2" ];
+c2256_AuctionWrite -> c4278_FacadeImplementationState [ label="3" ];
+c2256_AuctionWrite[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>AuctionWrite</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    executeAuctionBorrow(int256)</TD></TR><TR><TD align="left">    executeAuctionCollateral(int256)</TD></TR></TABLE> >];
+
+c2378_BorrowVaultWrite -> c4403_LTVState [ label="1" ];
+c2378_BorrowVaultWrite -> c2539_CommonWrite [ label="2" ];
+c2378_BorrowVaultWrite -> c4278_FacadeImplementationState [ label="3" ];
+c2378_BorrowVaultWrite[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>BorrowVaultWrite</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    deposit(uint256,address)</TD></TR><TR><TD align="left">    withdraw(uint256,address,address)</TD></TR><TR><TD align="left">    mint(uint256,address)</TD></TR><TR><TD align="left">    redeem(uint256,address,address)</TD></TR></TABLE> >];
+
+c2500_CollateralVaultWrite -> c4403_LTVState [ label="1" ];
+c2500_CollateralVaultWrite -> c2539_CommonWrite [ label="2" ];
+c2500_CollateralVaultWrite -> c4278_FacadeImplementationState [ label="3" ];
+c2500_CollateralVaultWrite[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>CollateralVaultWrite</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    depositCollateral(uint256,address)</TD></TR><TR><TD align="left">    withdrawCollateral(uint256,address,address)</TD></TR><TR><TD align="left">    mintCollateral(uint256,address)</TD></TR><TR><TD align="left">    redeemCollateral(uint256,address,address)</TD></TR></TABLE> >];
+
+c2539_CommonWrite -> c4788_DelegateCallPostCheck;
+c2539_CommonWrite[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>CommonWrite</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    _delegate(address,bytes)</TD></TR></TABLE> >];
+
+c2633_ERC20Write -> c4403_LTVState [ label="1" ];
+c2633_ERC20Write -> c2539_CommonWrite [ label="2" ];
+c2633_ERC20Write -> c4278_FacadeImplementationState [ label="3" ];
+c2633_ERC20Write[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>ERC20Write</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    approve(address,uint256)</TD></TR><TR><TD align="left">    transfer(address,uint256)</TD></TR><TR><TD align="left">    transferFrom(address,address,uint256)</TD></TR></TABLE> >];
+
+c2668_InitializeWrite -> c2539_CommonWrite [ label="1" ];
+c2668_InitializeWrite -> c4278_FacadeImplementationState [ label="2" ];
+c2668_InitializeWrite[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>InitializeWrite</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    initialize(StateInitData)</TD></TR></TABLE> >];
+
+c2810_LowLevelRebalanceWrite -> c4403_LTVState [ label="1" ];
+c2810_LowLevelRebalanceWrite -> c2539_CommonWrite [ label="2" ];
+c2810_LowLevelRebalanceWrite -> c4278_FacadeImplementationState [ label="3" ];
+c2810_LowLevelRebalanceWrite[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>LowLevelRebalanceWrite</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    executeLowLevelRebalanceShares(int256)</TD></TR><TR><TD align="left">    executeLowLevelRebalanceBorrow(int256)</TD></TR><TR><TD align="left">    executeLowLevelRebalanceCollateral(int256)</TD></TR><TR><TD align="left">    executeLowLevelRebalanceBorrowHint(int256,bool)</TD></TR><TR><TD align="left">    executeLowLevelRebalanceCollateralHint(int256,bool)</TD></TR></TABLE> >];
+
+c3620_BoolReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>BoolReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    _isDepositDisabled(uint8)</TD></TR><TR><TD align="left">    _isVaultDeleveraged(uint8)</TD></TR><TR><TD align="left">    _isWhitelistActivated(uint8)</TD></TR><TR><TD align="left">    _isWithdrawDisabled(uint8)</TD></TR><TR><TD align="left">    _isProtocolPaused(uint8)</TD></TR><TR><TD align="left">    _isSoftLiquidationEnabledForAnyone(uint8)</TD></TR><TR><TD align="left">    _getBool(uint8,uint8)</TD></TR></TABLE> >];
+
+c3650_GetLendingConnectorStateReader -> c4403_LTVState;
+c3650_GetLendingConnectorStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>GetLendingConnectorStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    getLendingConnectorState()</TD></TR></TABLE> >];
+
+c3677_GetAuctionStateReader -> c4403_LTVState;
+c3677_GetAuctionStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>GetAuctionStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    getAuctionState()</TD></TR></TABLE> >];
+
+c3715_GetRealBorrowAssetsReader -> c4403_LTVState [ label="1" ];
+c3715_GetRealBorrowAssetsReader -> c3620_BoolReader [ label="2" ];
+c3715_GetRealBorrowAssetsReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>GetRealBorrowAssetsReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    _getRealBorrowAssets(bool)</TD></TR></TABLE> >];
+
+c3778_GetRealCollateralAndRealBorrowAssetsReader -> c4403_LTVState [ label="1" ];
+c3778_GetRealCollateralAndRealBorrowAssetsReader -> c3620_BoolReader [ label="2" ];
+c3778_GetRealCollateralAndRealBorrowAssetsReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>GetRealCollateralAndRealBorrowAssetsReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    getRealCollateralAndRealBorrowAssets(bool)</TD></TR></TABLE> >];
+
+c3816_GetRealCollateralAssetsReader -> c4403_LTVState [ label="1" ];
+c3816_GetRealCollateralAssetsReader -> c3620_BoolReader [ label="2" ];
+c3816_GetRealCollateralAssetsReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>GetRealCollateralAssetsReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    _getRealCollateralAssets(bool)</TD></TR></TABLE> >];
+
+c3856_MaxGrowthFeeStateReader -> c4269_TotalAssetsStateReader;
+c3856_MaxGrowthFeeStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxGrowthFeeStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxGrowthFeeState()</TD></TR></TABLE> >];
+
+c3888_MaxLowLevelRebalanceBorrowStateReader -> c3715_GetRealBorrowAssetsReader;
+c3888_MaxLowLevelRebalanceBorrowStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxLowLevelRebalanceBorrowStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxLowLevelRebalanceBorrowState()</TD></TR></TABLE> >];
+
+c3920_MaxLowLevelRebalanceCollateralStateReader -> c3816_GetRealCollateralAssetsReader;
+c3920_MaxLowLevelRebalanceCollateralStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxLowLevelRebalanceCollateralStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxLowLevelRebalanceCollateralState()</TD></TR></TABLE> >];
+
+c3955_MaxLowLevelRebalanceSharesStateReader -> c3856_MaxGrowthFeeStateReader;
+c3955_MaxLowLevelRebalanceSharesStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxLowLevelRebalanceSharesStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxLowLevelRebalanceSharesState()</TD></TR></TABLE> >];
+
+c4004_PreviewLowLevelRebalanceStateReader -> c3856_MaxGrowthFeeStateReader;
+c4004_PreviewLowLevelRebalanceStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>PreviewLowLevelRebalanceStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    previewLowLevelRebalanceState()</TD></TR></TABLE> >];
+
+c4030_MaxDepositMintBorrowVaultStateReader -> c4170_PreviewDepositVaultStateReader;
+c4030_MaxDepositMintBorrowVaultStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxDepositMintBorrowVaultStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxDepositMintBorrowVaultState()</TD></TR></TABLE> >];
+
+c4056_MaxDepositMintCollateralVaultStateReader -> c4170_PreviewDepositVaultStateReader;
+c4056_MaxDepositMintCollateralVaultStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxDepositMintCollateralVaultStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxDepositMintCollateralVaultState()</TD></TR></TABLE> >];
+
+c4086_MaxWithdrawRedeemBorrowVaultStateReader -> c4214_PreviewWithdrawVaultStateReader;
+c4086_MaxWithdrawRedeemBorrowVaultStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxWithdrawRedeemBorrowVaultStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxWithdrawRedeemBorrowVaultState(address)</TD></TR></TABLE> >];
+
+c4116_MaxWithdrawRedeemCollateralVaultStateReader -> c4214_PreviewWithdrawVaultStateReader;
+c4116_MaxWithdrawRedeemCollateralVaultStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>MaxWithdrawRedeemCollateralVaultStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    maxWithdrawRedeemCollateralVaultState(address)</TD></TR></TABLE> >];
+
+c4170_PreviewDepositVaultStateReader -> c3856_MaxGrowthFeeStateReader;
+c4170_PreviewDepositVaultStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>PreviewDepositVaultStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    previewDepositVaultState()</TD></TR></TABLE> >];
+
+c4214_PreviewWithdrawVaultStateReader -> c3856_MaxGrowthFeeStateReader;
+c4214_PreviewWithdrawVaultStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>PreviewWithdrawVaultStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    previewWithdrawVaultState()</TD></TR></TABLE> >];
+
+c4269_TotalAssetsStateReader -> c3778_GetRealCollateralAndRealBorrowAssetsReader;
+c4269_TotalAssetsStateReader[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>TotalAssetsStateReader</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    totalAssetsState(bool)</TD></TR></TABLE> >];
+
+c4278_FacadeImplementationState[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>FacadeImplementationState</B></TD></TR><TR><TD align="left"><I>Public Variables:</I></TD></TR><TR><TD align="left">    MODULES<font color="blue" POINT-SIZE="10"> (IModules)</font></TD></TR></TABLE> >];
+
+c4403_LTVState[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>LTVState</B></TD></TR><TR><TD align="left"><I>Public Variables:</I></TD></TR><TR><TD align="left">    feeCollector</TD></TR><TR><TD align="left">    collateralToken<font color="blue" POINT-SIZE="10"> (IERC20)</font></TD></TR><TR><TD align="left">    collateralTokenDecimals</TD></TR><TR><TD align="left">    borrowToken<font color="blue" POINT-SIZE="10"> (IERC20)</font></TD></TR><TR><TD align="left">    borrowTokenDecimals</TD></TR><TR><TD align="left">    lendingConnector<font color="blue" POINT-SIZE="10"> (ILendingConnector)</font></TD></TR><TR><TD align="left">    vaultBalanceAsLendingConnector<font color="blue" POINT-SIZE="10"> (ILendingConnector)</font></TD></TR><TR><TD align="left">    oracleConnector<font color="blue" POINT-SIZE="10"> (IOracleConnector)</font></TD></TR><TR><TD align="left">    slippageConnector<font color="blue" POINT-SIZE="10"> (ISlippageConnector)</font></TD></TR><TR><TD align="left">    governor</TD></TR><TR><TD align="left">    guardian</TD></TR><TR><TD align="left">    emergencyDeleverager</TD></TR><TR><TD align="left">    whitelistRegistry<font color="blue" POINT-SIZE="10"> (IWhitelistRegistry)</font></TD></TR><TR><TD align="left">    futureBorrowAssets</TD></TR><TR><TD align="left">    futureCollateralAssets</TD></TR><TR><TD align="left">    futureRewardBorrowAssets</TD></TR><TR><TD align="left">    futureRewardCollateralAssets</TD></TR><TR><TD align="left">    baseTotalSupply</TD></TR><TR><TD align="left">    maxTotalAssetsInUnderlying</TD></TR><TR><TD align="left">    lastSeenTokenPrice</TD></TR><TR><TD align="left">    startAuction</TD></TR><TR><TD align="left">    auctionDuration</TD></TR><TR><TD align="left">    maxGrowthFeeDividend</TD></TR><TR><TD align="left">    maxGrowthFeeDivider</TD></TR><TR><TD align="left">    maxDeleverageFeeDividend</TD></TR><TR><TD align="left">    maxDeleverageFeeDivider</TD></TR><TR><TD align="left">    maxSafeLtvDividend</TD></TR><TR><TD align="left">    maxSafeLtvDivider</TD></TR><TR><TD align="left">    minProfitLtvDividend</TD></TR><TR><TD align="left">    minProfitLtvDivider</TD></TR><TR><TD align="left">    targetLtvDividend</TD></TR><TR><TD align="left">    targetLtvDivider</TD></TR><TR><TD align="left">    decimals</TD></TR><TR><TD align="left">    boolSlot</TD></TR><TR><TD align="left">    balanceOf</TD></TR><TR><TD align="left">    allowance</TD></TR><TR><TD align="left">    _isFunctionDisabled</TD></TR><TR><TD align="left">    name</TD></TR><TR><TD align="left">    symbol</TD></TR><TR><TD align="left">    lendingConnectorGetterData</TD></TR><TR><TD align="left">    oracleConnectorGetterData</TD></TR><TR><TD align="left">    slippageConnectorGetterData</TD></TR><TR><TD align="left">    vaultBalanceAsLendingConnectorGetterData</TD></TR><TR><TD align="left">    softLiquidationLtvDividend</TD></TR><TR><TD align="left">    softLiquidationLtvDivider</TD></TR><TR><TD align="left">    softLiquidationFeeDividend</TD></TR><TR><TD align="left">    softLiquidationFeeDivider</TD></TR><TR><TD align="left"><I>Private Variables:</I></TD></TR><TR><TD align="left">    _placeholderSlot</TD></TR></TABLE> >];
+
+c4788_DelegateCallPostCheck[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>DelegateCallPostCheck</B></TD></TR><TR><TD align="left"><I>Private Functions:</I></TD></TR><TR><TD align="left">    delegateCallPostCheck(address,bool,bytes)</TD></TR></TABLE> >];
+
+}
